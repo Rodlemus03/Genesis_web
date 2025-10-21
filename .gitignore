@@ -1,0 +1,34 @@
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Node/React
+**/node_modules/
+**/dist/
+**/.parcel-cache/
+**/.next/
+**/coverage/
+
+# Flutter/Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.gradle/
+**/Pods/
+
+# IDE
+.idea/
+.vscode/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Env/keys
+.env
+*.secrets.json
